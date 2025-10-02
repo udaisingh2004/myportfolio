@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>UDAI-Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <div class="brand">
+                    <div class="logo">U</div>
+                    <div>
+                        <div>UDAI</div>
+                        <div class="muted" style="font-size:12px">Fronted Developer</div>
+                    </div>
+                </div>
+                <nav>
+                    <a href="about">About</a>
+                    <a href="projects">Projects</a>
+                    <a href="contact">Contact</a>
+                </nav>
+            </header>
+        <main>
+            <section class="hero">
+                <div class="intro">
+                    <h1>Hi-I'm Udai.</h1>
+                    <p class="muted">I build web apps and clean UI. I specialize in HTML, CSS, JavaScript and React. </p>
+                    <p style="margin-top:12px">
+                        <a class="ghost" href="#projects">See my work</a>
+                        <a class="primary" href="#contact" style="margin-left:8px">Hire me</a>
+                    </p>
+                </div>
+                <aside class="card">
+                    <img src="myphoto.jpg" alt="udai photo.png">
+                    <p class="muted" style="margin-top: 8px">Location: Jaipur, India</p>
+                    <p class="muted">Email: udaisinghgurjar16@gmail.com</p>
+
+                </aside>
+
+            </section>
+            <section id="about">
+                <h2 class="section-title">About</h2>
+                <p class="muted">I'm a 5th semester B.TECH student </p>
+
+            </section>
+            <section id="projects">
+                <h2 class="section-title">Projects</h2>
+                <div class="project">
+                    <article class="project">
+                        <h3>Calaculator App</h3>
+                        <p class="muted">A lightweight JS calculator with keyboard support.</p>
+                        <p><a href="#" class="ghost">Live</a> <a href="#" class="ghost">https://github.com/udaisingh2004/calculator</a></p>
+                                            </article>
+
+                </div>
+            </section>
+            <section id="contact">
+                <h2 class="section-title">Contact</h2>
+                <form id="contactform">
+                    <input type="text" id="name" placeholder="your name" required>
+                    <input type="email" id="email" placeholder="your@gmail.com" required>
+                    <textarea id="message" rows="4" placeholder="How can i help?" required></textarea>
+                    <div style="display:flex; gap:8px">
+                        <button type="submit" class="primary">Send</button>
+                        <button type="button" class="ghost" id="downloadBtn">Download CV</button>
+                    </div>
+                    <div id="status" class="muted" style="margin-top:6px; font-size: 13px"></div>
+                </form>
+            </section>
+        </main> 
+        <footer>
+          © <span id="2025"></span> Udai - Built with ❤️
+        </footer>       
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
